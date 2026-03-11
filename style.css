@@ -1,0 +1,76 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+/* background image */
+background-image:url("bg.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+}
+
+/* box login */
+.login-box{
+background:white;
+padding:30px;
+border-radius:8px;
+width:300px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.login-box h2{
+margin-bottom:20px;
+}
+
+.login-box input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+/* button */
+.login-box button{
+padding:10px 20px;
+background:#2b7cff;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+/* hover effect */
+.login-box button:hover{
+background:#1a5edb;
+transform:scale(1.05);
+}
+
+/* error text */
+#errorMsg{
+color:red;
+font-size:14px;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+background-image: url("pggg.jpg ");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
